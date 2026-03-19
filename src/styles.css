@@ -218,6 +218,56 @@ h1 {
 .modal-title {
   margin-bottom: 0.5em;
 }
+.game-restart {
+  margin-top: 16px;
+  padding: 8px 16px;
+  background: var(--color-gray-300);
+  color: white;
+  border-radius: 4px;
+}
+
+/*
+  Keyboard styles
+*/
+.keyboard {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.keyboard-row {
+  display: flex;
+  gap: 8px;
+}
+.keyboard-row .keyboard-key {
+  display: grid;
+  place-content: center;
+  padding: 8px 12px;
+  border-radius: 4px;
+  background: var(--color-gray-700);
+  color: #000;
+  font-size: 0.875rem;
+  font-weight: 600;
+  flex: 1;
+}
+.keyboard-row .keyboard-key.enter,
+.keyboard-row .keyboard-key.delete {
+  flex: 1.5;
+}
+.keyboard-row .keyboard-key.correct {
+  background: var(--color-success);
+  border-color: var(--color-success);
+  color: #fff;
+}
+.keyboard-row .keyboard-key.misplaced {
+  background: var(--color-warning);
+  border-color: var(--color-warning);
+  color: #fff;
+}
+.keyboard-row .keyboard-key.incorrect {
+  background: var(--color-error);
+  border-color: var(--color-error);
+  color: #fff;
+}
 
 /*
   Keyframe animations
